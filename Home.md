@@ -1,0 +1,15 @@
+# InventoryManager
+
+InventoryManager is an Admidio plugin for managing an organization's inventory.
+
+## Features
+
+- Add, edit, and delete inventory items
+- Import and export inventory data
+- Filter and search functions
+- Notifications for inventory changes
+- Support for multiple languages
+
+## Getting Started
+
+To get started with InventoryManager, follow the [Installation](Installation) guide.
