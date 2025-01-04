@@ -8,6 +8,6 @@ Follow these steps to install the InventoryManager plugin:
 4. Open the Admidio web interface, log in, and navigate to the menu editing page. Ensure you have the necessary rights to edit menu entries.
 5. Set up a custom menu entry in Admidio referring to `/adm_plugins/InventoryManager/inventory_manager.php`. You can also set a custom icon and organize the menu or the appearance in the sidebar. 
 
-> **_NOTE:_** When creating this menu entry, it is strongly recommended to specify a role in the "Visible for" field!
+> **_NOTE:_** When creating this menu entry, it is strongly recommended to specify a role in the *"Visible for"* field!
 
 For more detailed instructions, refer to the [Usage](Usage) guide.

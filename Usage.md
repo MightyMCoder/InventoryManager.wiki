@@ -5,9 +5,8 @@ After installing and activating the plugin, you can reach the InventoryManager t
 ## Managing Inventory
 
 - **Add Item**: Navigate to the InventoryManager page and click on "Create a item". Fill in the required details and save.
-- **Edit Item**: Click on an item in the list to edit its details.
-- **Delete Item / make to former**: Click on the "-" right next to the item you want to delete. On the upcoming page click "Delete" to remove it from the inventory or click "Make to former" to remove it from the inventory but keep the data in the database.
-
+- **Edit Item**: Click on the *"edit symbol"* corresponding to the item you want to edit.
+- **Delete Item / Make to former**: Click on the *"trash symbol"* corresponding to the item you want to delete. On the upcoming page click "Delete" to remove it from the inventory or click "Make to former" to remove it from the inventory but keep the data in the database.
 
 ## Configuration
 

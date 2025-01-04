@@ -1,7 +1,7 @@
 # Support and Documentation
 
 For more information and support, refer to the [InventoryManager GitHub project page](https://github.com/MightyMCoder/InventoryManager).
-> **_NOTE:_** A detailed code-documentation is planned for future...
+> **_NOTE:_** *A detailed code-documentation is planned for future...*
 
 ## License
 

@@ -1,10 +1,10 @@
 # Configuration
 
-Configuration is managed through the "Preferences" button on the InventoryManager start page. Here you can adjust various settings and use specific plugin options:
+Configuration is managed through the *"Preferences"* button on the InventoryManager start page. Here you can adjust various settings and use specific plugin options:
 
 - **Maintain itemfields**: Add or Customize the fields for inventory items.
 - **Export**: Define the filename for exporting data.
-- **Import**: Import inventory data from CSV or XLSX formats.
+- **Import**: Import inventory data from *CSV* or *XLSX* formats.
 - **Uninstall**: Remove all data related to the plugin from the database (from current or all organizations).
 - **Access permission for preferences**: Set permissions for different user roles to access and manage the inventory preferences.
 
