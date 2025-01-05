@@ -7,6 +7,7 @@
 
 ## Configuration
 - [Configuration](Configuration)
+- [Profile View Addin](Profile-View-AddIn)
 - [Import and Export](Import-and-Export)
 - [Notifications](Notifications)
 
