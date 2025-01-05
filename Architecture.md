@@ -10,4 +10,5 @@ InventoryManager is built as a plugin for Admidio. It follows the standard Admid
 - **languages/**: Contains language files for localization.
 - **preferences/**: Contains the plugin's configuration and preferences.
 
+***
 For more details on the plugin's features, refer to the [Features](Features) guide.
