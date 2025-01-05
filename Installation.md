@@ -11,4 +11,4 @@ Follow these steps to install the InventoryManager plugin:
 > **_NOTE:_** When creating this menu entry, it is strongly recommended to specify a role in the *"Visible for"* field!
 
 ***
-For more detailed instructions, refer to the [Usage](Usage) guide.
+For more detailed instructions on how to use this plugin, refer to the [Usage](Usage) guide.
