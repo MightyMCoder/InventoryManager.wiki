@@ -11,4 +11,5 @@
 1. Ensure your changes are well-documented and tested.
 2. Submit a pull request with a clear description of your changes.
 
+***
 For more information on the plugin's architecture, refer to the [Architecture](Architecture) guide.
