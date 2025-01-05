@@ -1,4 +1,4 @@
-# Profile view settings AddIn
+# Profile view AddIn
 
 Issued items can be viewed in a member’s profile view. By default, only the item name and the last receiver is displayed. In addition to that one other item field can be selected for displaying in a member’s profile view.
 
