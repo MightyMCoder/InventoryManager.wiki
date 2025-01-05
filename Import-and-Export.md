@@ -16,3 +16,6 @@ The plugin supports importing and exporting inventory data in *CSV* and *XLSX* f
 4. Click on *"Assign fields"*.
 5. If necessary create missing item fields.
 6. Map the fields if necessary and click *"Import"*.
+
+***
+For more details on notifications, refer to the [Notifications](Notifications) guide.
