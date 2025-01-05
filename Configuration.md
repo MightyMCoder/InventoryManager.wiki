@@ -15,3 +15,5 @@ For more information on how to use the profile view AddIn, refer to the [Profile
 For more information on importing and exporting data, refer to the [Import and Export](Import-and-Export) guide.
 
 For more details on notifications, refer to the [Notifications](Notifications) guide.
+
+For more support and documentation, refer to the [Support and Documentation](https://github.com/MightyMCoder/InventoryManager/wiki/Support-and-Documentation) guide.
