@@ -9,4 +9,8 @@ Configuration is managed through the *"Preferences"* button on the InventoryMana
 - **Uninstall**: Remove all data related to the plugin from the database (from current or all organizations).
 - **Access permission for preferences**: Set permissions for different user roles to access and manage the inventory preferences.
 
+For more information on how to use the profile view AddIn, refer to the [Profile View Addin](Profile-View-AddIn) guide.
+
 For more information on importing and exporting data, refer to the [Import and Export](Import-and-Export) guide.
+
+For more details on notifications, refer to the [Notifications](Notifications) guide.
