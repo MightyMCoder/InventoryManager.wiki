@@ -3,6 +3,7 @@
 InventoryManager offers a range of features to help you manage your organization's inventory:
 
 - **Add, Edit, and Delete Items**: Easily manage inventory items.
+- **Borrow items**: By default you can borrow inventory items and track their state
 - **Import and Export Data**: Import and export inventory data in CSV and XLSX formats.
 - **Filter and Search**: Use various filters and search functions to find items quickly.
 - **Notifications**: Receive notifications for inventory changes.
