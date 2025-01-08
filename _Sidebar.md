@@ -3,6 +3,7 @@
 ## Getting Started
 - [Home](Home)
 - [Installation](Installation)
+- [Update](Update)
 - [Usage](Usage)
 
 ## Configuration
