@@ -14,3 +14,7 @@ InventoryManager is an Admidio plugin for managing an organization's inventory.
 ## Getting Started
 
 To get started with InventoryManager, follow the [Installation](Installation) guide.
+
+
+***
+For update instructions, refer to the [Update](Update) guide.
